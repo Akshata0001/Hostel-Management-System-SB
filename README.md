@@ -1,3 +1,25 @@
+<img width="1600" height="857" alt="WhatsApp Image 2026-12-01 at 09 47 35 (1) - Copy" src="https://github.com/user-attachments/assets/af14d36b-901e-4086-ac12-644ba9091a58" />
+<img width="1600" height="820" alt="WhatsApp Image 2026-12-01 at 09 46 22 - Copy" src="https://github.com/user-attachments/assets/3bc4deb1-3a6e-4adc-af40-5dcaf812991f" />
+<img width="1600" height="860" alt="WhatsApp Image 2026-12-01 at 09 46 22 (2) - Copy" src="https://github.com/user-attachments/assets/0eb890b5-dc04-4a68-b7a3-5ed9f049235e" />
+<img width="1600" height="833" alt="WhatsApp Image 2026-12-01 at 09 46 22 (1) - Copy" src="https://github.com/user-attachments/assets/1dea6e44-8d94-416d-bddd-dfd3f408aff5" />
+<img width="1600" height="858" alt="WhatsApp Image 2026-12-01 at 09 47 38" src="https://github.com/user-attachments/assets/974dd1de-d42b-4da6-8ea3-0f4adef46a89" />
+<img width="1600" height="828" alt="WhatsApp Image 2026-12-01 at 09 47 37" src="https://github.com/user-attachments/assets/153c70d1-71b9-4c7b-85ca-6bd1033b6a1a" />
+<img width="1600" height="862" alt="WhatsApp Image 2026-12-01 at 09 47 37 (3)" src="https://github.com/user-attachments/assets/f31a3f00-982d-49d3-8ed0-6ea63f046e25" />
+<img width="1600" height="860" alt="WhatsApp Image 2026-12-01 at 09 47 37 (2)" src="https://github.com/user-attachments/assets/2d08beb8-665a-4d28-b7a6-65abb9522c77" />
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-01 at 09 47 37 (1)" src="https://github.com/user-attachments/assets/50a0cd76-2a6b-4070-aeab-e63363f0e141" />
+<img width="1600" height="833" alt="WhatsApp Image 2026-12-01 at 09 47 36" src="https://github.com/user-attachments/assets/f715f236-9649-4fd9-a1dd-af760c16c160" />
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-01 at 09 47 36 (1)" src="https://github.com/user-attachments/assets/c26fc8a5-ce1a-41d1-80f4-1d99260c0ece" />
+<img width="1600" height="848" alt="WhatsApp Image 2026-12-01 at 09 47 35" src="https://github.com/user-attachments/assets/aa511b04-cc92-48a4-8320-3c7a756b281c" />
+<img width="1600" height="845" alt="WhatsApp Image 2026-12-01 at 09 47 35 (4)" src="https://github.com/user-attachments/assets/c806cc85-f688-449c-b4fe-77bac1b65468" />
+<img width="1600" height="859" alt="WhatsApp Image 2026-12-01 at 09 47 35 (3)" src="https://github.com/user-attachments/assets/151d1425-21d6-4a1c-b240-a99b7ff177a6" />
+<img width="1600" height="861" alt="WhatsApp Image 2026-12-01 at 09 47 35 (2)" src="https://github.com/user-attachments/assets/8a8f2ae2-dd4e-4ecf-9d04-6db0615c3177" />
+<img width="1600" height="857" alt="WhatsApp Image 2026-12-01 at 09 47 35 (1)" src="https://github.com/user-attachments/assets/c4995a5e-d85e-4d31-a929-67907c0e8731" />
+<img width="1600" height="820" alt="WhatsApp Image 2026-12-01 at 09 46 22" src="https://github.com/user-attachments/assets/cf4484f0-b6ff-49ca-b7b5-b146bac0263d" />
+<img width="1600" height="860" alt="WhatsApp Image 2026-12-01 at 09 46 22 (2)" src="https://github.com/user-attachments/assets/4f3215ab-16c3-46fe-ab4c-b525118710bb" />
+<img width="1600" height="833" alt="WhatsApp Image 2026-12-01 at 09 46 22 (1)" src="https://github.com/user-attachments/assets/8b20aeef-ad6f-468e-ba13-bce9e114a045" />
+<img width="1600" height="861" alt="WhatsApp Image 2026-12-01 at 09 47 35 (2) - Copy" src="https://github.com/user-attachments/assets/4b545874-4f32-410a-9b8b-933769546b82" />
+
+
 Output of Hostel-Management-System
 
 Dashboard:
